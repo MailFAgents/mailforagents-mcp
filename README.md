@@ -80,13 +80,13 @@ Header: Authorization: Bearer mfa_mcp_...
 | `list_messages` | List a folder (inbox, sent, drafts, scheduled, archive, trash, starred, all), filter by unread, sender or label. |
 | `search_messages` | Full-text search with sender, date range and attachment filters. |
 | `get_thread` | A whole conversation, optionally with quoted text. |
-| `send_message` | Send a new email with cc/bcc and attachments. |
+| `send_message` | Send a new email with cc/bcc and attachments. With `send_as: "link"` the files are saved to the drive and the email carries one public link instead of attachments (also on `reply` and `create_draft`). |
 | `reply` | Reply or reply-all in a thread. |
 | `forward` | Forward a message, with or without its attachments. |
 | `create_draft` / `update_draft` | Write drafts for a human to review. |
 | `list_attachments` | Files received or uploaded, filtered by sender, type or name. |
 | `get_attachment` | Read PDF, Word, Excel (one CSV per sheet) and PowerPoint as text, or get the file. |
-| `upload_file` | Save a file to the inbox drive. |
+| `upload_file` | Save one or more files (up to 10) to the inbox drive, optionally in a folder. With `share: true` it also creates a public link with all of them. |
 | `share_files` | Share one or more files through a public link with a token (15 days by default, or 30 or 90). Anyone with the link can view and download them without an account. With `send_to`, it also emails the link from the inbox, one separate message per address. |
 | `list_shares` | Active share links with their files, expiry and downloads. |
 | `revoke_share` | Turn off a share link right away. |
