@@ -87,7 +87,7 @@ Header: Authorization: Bearer mfa_mcp_...
 | `list_attachments` | Files received or uploaded, filtered by sender, type or name. |
 | `get_attachment` | Read PDF, Word, Excel (one CSV per sheet) and PowerPoint as text, or get the file. |
 | `upload_file` | Save a file to the inbox drive. |
-| `share_files` | Share one or more files through a public link with a token (15 days by default, or 30 or 90). Anyone with the link can view and download them without an account. |
+| `share_files` | Share one or more files through a public link with a token (15 days by default, or 30 or 90). Anyone with the link can view and download them without an account. With `send_to`, it also emails the link from the inbox, one separate message per address. |
 | `list_shares` | Active share links with their files, expiry and downloads. |
 | `revoke_share` | Turn off a share link right away. |
 | `move_message` / `add_label` | Organize: folders and labels. |
