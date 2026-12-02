@@ -84,7 +84,8 @@ Header: Authorization: Bearer mfa_mcp_...
 | `reply` | Reply or reply-all in a thread. |
 | `forward` | Forward a message, with or without its attachments. |
 | `create_draft` / `update_draft` | Write drafts for a human to review. |
-| `list_attachments` | Files received or uploaded, filtered by sender, type or name. |
+| `list_folders` | Drive folders with how many files each one has. |
+| `list_attachments` | Find files received or uploaded, filtered by folder, sender, type or text (name, subject or sender). |
 | `get_attachment` | Read PDF, Word, Excel (one CSV per sheet) and PowerPoint as text, or get the file. |
 | `upload_file` | Save one or more files (up to 10) to the inbox drive, optionally in a folder. With `share: true` it also creates a public link with all of them. |
 | `share_files` | Share one or more files through a public link with a token (15 days by default, or 30 or 90). Anyone with the link can view and download them without an account. With `send_to`, it also emails the link from the inbox, one separate message per address. |

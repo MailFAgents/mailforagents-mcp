@@ -72,7 +72,7 @@ Header: Authorization: Bearer mfa_mcp_...
 
 ## Herramientas
 
-`get_mailbox`, `list_messages`, `search_messages`, `get_thread`, `send_message` (con `send_as: "link"` manda un enlace en vez de adjuntos), `reply`, `forward`, `create_draft`, `update_draft`, `list_attachments`, `get_attachment` (PDF, Word, Excel y PowerPoint como texto), `upload_file` (uno o varios archivos, a una carpeta, y si quieres con enlace), `share_files` (enlace público con token para varios archivos: 15 días por defecto, o 30 o 90; con `send_to` además lo manda por correo, un mensaje a cada dirección), `list_shares`, `revoke_share`, `move_message`, `add_label`, `massive_send` (una llamada, muchos destinatarios, con variables), `get_massive_send`, `retry_message` y `update_mailbox` (cambia el nombre visible y la firma). El detalle está en el [README en inglés](README.md#tools).
+`get_mailbox`, `list_messages`, `search_messages`, `get_thread`, `send_message` (con `send_as: "link"` manda un enlace en vez de adjuntos), `reply`, `forward`, `create_draft`, `update_draft`, `list_folders`, `list_attachments` (por carpeta, remitente, tipo o texto), `get_attachment` (PDF, Word, Excel y PowerPoint como texto), `upload_file` (uno o varios archivos, a una carpeta, y si quieres con enlace), `share_files` (enlace público con token para varios archivos: 15 días por defecto, o 30 o 90; con `send_to` además lo manda por correo, un mensaje a cada dirección), `list_shares`, `revoke_share`, `move_message`, `add_label`, `massive_send` (una llamada, muchos destinatarios, con variables), `get_massive_send`, `retry_message` y `update_mailbox` (cambia el nombre visible y la firma). El detalle está en el [README en inglés](README.md#tools).
 
 ## Seguridad
 
