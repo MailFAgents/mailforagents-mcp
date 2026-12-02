@@ -84,7 +84,12 @@ Header: Authorization: Bearer mfa_mcp_...
 | `reply` | Reply or reply-all in a thread. |
 | `forward` | Forward a message, with or without its attachments. |
 | `create_draft` / `update_draft` | Write drafts for a human to review. |
-| `list_folders` | Drive folders with how many files each one has. |
+| `list_folders` | Drive folders and subfolders with their path and how many files each one has. |
+| `create_folder` | Create a folder; paths like `Clients/Acme` create the parents too. |
+| `move_files` | Move files to a folder (created if missing) or out of any folder. |
+| `copy_files` | Make independent copies of files. |
+| `rename_file` | Rename a file. |
+| `trash_files` | Move files to the trash, or restore them. |
 | `list_attachments` | Find files received or uploaded, filtered by folder, sender, type or text (name, subject or sender). |
 | `get_attachment` | Read PDF, Word, Excel (one CSV per sheet) and PowerPoint as text, or get the file. |
 | `upload_file` | Save one or more files (up to 10) to the inbox drive, optionally in a folder. With `share: true` it also creates a public link with all of them. |
